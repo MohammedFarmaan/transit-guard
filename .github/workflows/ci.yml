@@ -13,4 +13,4 @@ jobs:
     steps:
       - uses: actions/checkout@4
       - name: placeholder check
-      - run: echo "CI is wired up!"
+        run: echo "CI is wired up!"
